@@ -1,0 +1,50 @@
+# AI Subscription Price Tracker（全网 AI 会员每日底价追踪）
+
+> 🕒 Last Auto-Updated: **2026-12-06 20:40 (UTC+8)** · Powered by **[AI聚合比价空间 (aibijia.top)](https://aibijia.top)** & **[AI Price Terminal (aiprice.top)](https://aiprice.top)**
+
+Track live market prices across **2,300+ shops** and **80,000+ offers** for **ChatGPT Plus / Pro, Claude Pro / Max, Gemini Pro / Ultra, SuperGrok, Cursor Pro, AI APIs, and Gmail** — automatically updated every morning via GitHub Actions.
+
+- 🇨🇳 **中文实时比价站**：https://aibijia.top
+- 🌍 **English Price Terminal**：https://aiprice.top
+- 📢 **Telegram 每日降价自动播报频道**：https://t.me/aibijia_top
+
+---
+
+## 📊 Today's Live Market Benchmarks（今日主流 AI 会员实时底价）
+
+*Floor price excludes `< ¥1` deposit/placeholder links. Warranty price reflects the lowest offer with explicit replacement/duration warranty.*
+
+| Service / 模型服务 | Tiers / 规格 | Live Offers / 在售报价 | Floor Price / 地板价 | Warranty Floor / 质保最低价 | Compare / 实时比价 |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **ChatGPT Plus** | Personal Top-up / Account / CDK | 2,876 | `¥6 (~$0.8)` | **`¥9.6 (~$1.3)`** | [中文比价](https://aibijia.top/p/chatgpt-plus/) · [English](https://aiprice.top/p/chatgpt-plus/) |
+| **ChatGPT Pro** | 100 / 200 / 500 Tiers | 2,673 | `¥121.29 (~$17)` | **`¥460 (~$63)`** | [中文比价](https://aibijia.top/p/chatgpt-pro/) · [English](https://aiprice.top/p/chatgpt-pro/) |
+| **Claude Pro** | Personal Top-up / Ready Account | 395 | `¥19 (~$2.6)` | **`¥135 (~$19)`** | [中文比价](https://aibijia.top/p/claude-pro/) · [English](https://aiprice.top/p/claude-pro/) |
+| **Claude Max** | 5x / 20x High-Quota Plans | 506 | `¥580 (~$80)` | **`¥630 (~$87)`** | [中文比价](https://aibijia.top/p/claude-max/) · [English](https://aiprice.top/p/claude-max/) |
+| **Gemini Pro (Google AI Pro)** | Monthly / Annual / Student | 697 | `¥6 (~$0.8)` | **`¥46.8 (~$6.5)`** | [中文比价](https://aibijia.top/p/gemini-pro/) · [English](https://aiprice.top/p/gemini-pro/) |
+| **Gemini Ultra** | 5x / 20x Shared & Dedicated | 412 | `¥106 (~$15)` | **`¥176 (~$24)`** | [中文比价](https://aibijia.top/p/gemini-ultra/) · [English](https://aiprice.top/p/gemini-ultra/) |
+| **SuperGrok / Grok Plus** | Official Top-up / CDK / Account | 465 | `¥10 (~$1.4)` | **`¥33 (~$4.6)`** | [中文比价](https://aibijia.top/p/grok/) · [English](https://aiprice.top/p/grok/) |
+| **Cursor Pro / Ultra** | AI Coding Subscription | 86 | `¥57.5 (~$7.9)` | **`¥57.5 (~$7.9)`** | [中文比价](https://aibijia.top/p/cursor/) · [English](https://aiprice.top/p/cursor/) |
+| **AI API 中转 / 额度** | OpenAI / Claude / Gemini API | 0 | `-` | **`-`** | [中文比价](https://aibijia.top/p/ai-api/) · [English](https://aiprice.top/p/ai-api/) |
+| **Gmail / 谷歌老邮箱** | Aged / Verified Google Accounts | 1,103 | `¥1 (~$0.1)` | **`¥24.5 (~$3.4)`** | [中文比价](https://aibijia.top/p/gmail/) · [English](https://aiprice.top/p/gmail/) |
+
+---
+
+## ✨ Why Use This Tracker?（核心特色）
+
+1. **No Fake ¥0.1 Bait Links**：Automatically filters `< ¥1` deposit/placeholder listings so you see real checkout prices.
+2. **Floor vs. Warranty Separation**：Clearly distinguishes bare-account floor prices from 30-day warranty offers and market medians.
+3. **Daily Dead-Link Cleanup**：Automated daily refresh removes delisted shops and dead product URLs.
+4. **Side-by-Side PK Compare**：Compare up to 4 offers side by side on [aibijia.top](https://aibijia.top) / [aiprice.top](https://aiprice.top).
+5. **100% Free & Independent**：We do not sell accounts or take commissions — pure third-party price aggregation.
+
+---
+
+## 🔔 Daily Price-Drop Alerts（订阅每日降价提醒）
+
+Don't want to check the site every day? Join the automated Telegram channel for daily floor prices & top drops:
+
+👉 **https://t.me/aibijia_top**
+
+---
+
+*Disclaimer: This repository only aggregates publicly listed third-party pricing metadata for comparison and research purposes. Please verify warranty terms directly on the original store before purchasing.*
