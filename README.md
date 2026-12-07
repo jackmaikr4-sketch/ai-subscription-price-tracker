@@ -1,6 +1,6 @@
 # AI Subscription Price Tracker（全网 AI 会员每日底价追踪）
 
-> 🕒 Last Auto-Updated: **2026-12-06 20:40 (UTC+8)** · Powered by **[AI聚合比价空间 (aibijia.top)](https://aibijia.top)** & **[AI Price Terminal (aiprice.top)](https://aiprice.top)**
+> 🕒 Last Auto-Updated: **2026-12-07 10:44 (UTC+8)** · Powered by **[AI聚合比价空间 (aibijia.top)](https://aibijia.top)** & **[AI Price Terminal (aiprice.top)](https://aiprice.top)**
 
 Track live market prices across **2,300+ shops** and **80,000+ offers** for **ChatGPT Plus / Pro, Claude Pro / Max, Gemini Pro / Ultra, SuperGrok, Cursor Pro, AI APIs, and Gmail** — automatically updated every morning via GitHub Actions.
 
