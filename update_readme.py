@@ -72,6 +72,9 @@ Track live market prices across **2,300+ shops** and **80,000+ offers** for **Ch
 
 - 🇨🇳 **中文实时比价站**：https://aibijia.top
 - 🌍 **English Price Terminal**：https://aiprice.top
+- 🔌 **MCP Server (Cursor / Claude Code / Cherry Studio)**：https://github.com/jackmaikr4-sketch/ai-price-mcp (`npx -y github:jackmaikr4-sketch/ai-price-mcp`)
+- 📰 **RSS 每日底价与降价订阅源 (Folo / Feedly)**：https://aibijia.top/feed.xml
+- 🤖 **LLM / AI Search Feed (`llms.txt`)**：https://aiprice.top/llms.txt
 - 📢 **Telegram 每日降价自动播报频道**：https://t.me/aibijia_top
 
 ---
