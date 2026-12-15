@@ -13,12 +13,19 @@ USD_RATE = 7.25
 PAGES = [
     ("chatgpt-plus", "ChatGPT Plus", "Personal Top-up / Account / CDK"),
     ("chatgpt-pro", "ChatGPT Pro", "100 / 200 / 500 Tiers"),
+    ("codex", "OpenAI Codex", "Credits / Top-up / Ready Account"),
     ("claude-pro", "Claude Pro", "Personal Top-up / Ready Account"),
     ("claude-max", "Claude Max", "5x / 20x High-Quota Plans"),
+    ("claude-code", "Claude Code", "Max 5x/20x & API Credits"),
     ("gemini-pro", "Gemini Pro (Google AI Pro)", "Monthly / Annual / Student"),
     ("gemini-ultra", "Gemini Ultra", "5x / 20x Shared & Dedicated"),
+    ("antigravity", "Google Antigravity IDE", "Pro / Ultra Coding Accounts"),
     ("grok", "SuperGrok / Grok Plus", "Official Top-up / CDK / Account"),
+    ("grok-premium", "Grok Premium ($30 Tier)", "US Official Top-up / 30d Warranty"),
     ("cursor", "Cursor Pro / Ultra", "AI Coding Subscription"),
+    ("muse", "Muse (1B Token)", "High-Quota AI Accounts"),
+    ("dreamina", "Dreamina / 即梦 AI", "AI Image & Video Credits"),
+    ("capcut", "CapCut Pro / 剪映", "Pro Subscriptions & Accounts"),
     ("ai-api", "AI API 中转 / 额度", "OpenAI / Claude / Gemini API"),
     ("gmail", "Gmail / 谷歌老邮箱", "Aged / Verified Google Accounts"),
 ]
@@ -86,6 +93,11 @@ Track live market prices across **2,300+ shops** and **80,000+ offers** for **Ch
 | Service / 模型服务 | Tiers / 规格 | Live Offers / 在售报价 | Floor Price / 地板价 | Warranty Floor / 质保最低价 | Compare / 实时比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 {table}
+
+### 🔍 Side-by-Side Comparison Guides（横向底价对比与避坑指南）
+- **ChatGPT Plus vs Claude Pro vs Gemini Pro vs SuperGrok**: [中文横评](https://aibijia.top/p/chatgpt-vs-claude-vs-gemini/) · [English Benchmark](https://aiprice.top/p/chatgpt-vs-claude-vs-gemini/)
+- **AI Coding Price Comparison (Cursor vs Claude Code vs Codex vs Antigravity)**: [中文横评](https://aibijia.top/p/ai-coding-price-comparison/) · [English Benchmark](https://aiprice.top/p/ai-coding-price-comparison/)
+- **Safe Buying Guide (Spot Floor vs 30-Day Warranty)**: [中文避坑指南](https://aibijia.top/p/ai-account-buying-guide/) · [English Guide](https://aiprice.top/p/ai-account-buying-guide/)
 
 ---
 
