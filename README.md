@@ -1,6 +1,6 @@
 # AI Subscription Price Tracker（全网 AI 会员每日底价追踪）
 
-> 🕒 Last Auto-Updated: **2026-12-21 08:34 (UTC+8)** · Powered by **[AI聚合比价空间 (aibijia.top)](https://aibijia.top)** & **[AI Price Terminal (aiprice.top)](https://aiprice.top)**
+> 🕒 Last Auto-Updated: **2026-12-22 10:47 (UTC+8)** · Powered by **[AI聚合比价空间 (aibijia.top)](https://aibijia.top)** & **[AI Price Terminal (aiprice.top)](https://aiprice.top)**
 
 Track live market prices across **2,300+ shops** and **80,000+ offers** for **ChatGPT Plus / Pro, Claude Pro / Max, Gemini Pro / Ultra, SuperGrok, Cursor Pro, AI APIs, and Gmail** — automatically updated every morning via GitHub Actions.
 
@@ -19,23 +19,23 @@ Track live market prices across **2,300+ shops** and **80,000+ offers** for **Ch
 
 | Service / 模型服务 | Tiers / 规格 | Live Offers / 在售报价 | Floor Price / 地板价 | Warranty Floor / 质保最低价 | Compare / 实时比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **ChatGPT Plus** | Personal Top-up / Account / CDK | 2,783 | `¥6 (~$0.8)` | **`¥6 (~$0.8)`** | [中文比价](https://aibijia.top/p/chatgpt-plus/) · [English](https://aiprice.top/p/chatgpt-plus/) |
-| **ChatGPT Pro** | 100 / 200 / 500 Tiers | 2,344 | `¥180 (~$25)` | **`¥460 (~$63)`** | [中文比价](https://aibijia.top/p/chatgpt-pro/) · [English](https://aiprice.top/p/chatgpt-pro/) |
-| **OpenAI Codex** | Credits / Top-up / Ready Account | 5,971 | `¥1 (~$0.1)` | **`¥16.5 (~$2.3)`** | [中文比价](https://aibijia.top/p/codex/) · [English](https://aiprice.top/p/codex/) |
-| **Claude Pro** | Personal Top-up / Ready Account | 508 | `¥16 (~$2.2)` | **`¥89.54 (~$12)`** | [中文比价](https://aibijia.top/p/claude-pro/) · [English](https://aiprice.top/p/claude-pro/) |
-| **Claude Max** | 5x / 20x High-Quota Plans | 456 | `¥580 (~$80)` | **`¥630 (~$87)`** | [中文比价](https://aibijia.top/p/claude-max/) · [English](https://aiprice.top/p/claude-max/) |
-| **Claude Code** | Max 5x/20x & API Credits | 478 | `¥2.25 (~$0.3)` | **`¥630 (~$87)`** | [中文比价](https://aibijia.top/p/claude-code/) · [English](https://aiprice.top/p/claude-code/) |
-| **Gemini Pro (Google AI Pro)** | Monthly / Annual / Student | 1,146 | `¥8 (~$1.1)` | **`¥24.4 (~$3.4)`** | [中文比价](https://aibijia.top/p/gemini-pro/) · [English](https://aiprice.top/p/gemini-pro/) |
-| **Gemini Ultra** | 5x / 20x Shared & Dedicated | 657 | `¥130 (~$18)` | **`¥197.99 (~$27)`** | [中文比价](https://aibijia.top/p/gemini-ultra/) · [English](https://aiprice.top/p/gemini-ultra/) |
-| **Google Antigravity IDE** | Pro / Ultra Coding Accounts | 830 | `¥1.1 (~$0.2)` | **`¥89.5 (~$12)`** | [中文比价](https://aibijia.top/p/antigravity/) · [English](https://aiprice.top/p/antigravity/) |
-| **SuperGrok / Grok Plus** | Official Top-up / CDK / Account | 377 | `¥10 (~$1.4)` | **`¥32 (~$4.4)`** | [中文比价](https://aibijia.top/p/grok/) · [English](https://aiprice.top/p/grok/) |
-| **Grok Premium ($30 Tier)** | US Official Top-up / 30d Warranty | 84 | `¥53.1 (~$7.3)` | **`¥125 (~$17)`** | [中文比价](https://aibijia.top/p/grok-premium/) · [English](https://aiprice.top/p/grok-premium/) |
-| **Cursor Pro / Ultra** | AI Coding Subscription | 67 | `¥57.5 (~$7.9)` | **`¥57.5 (~$7.9)`** | [中文比价](https://aibijia.top/p/cursor/) · [English](https://aiprice.top/p/cursor/) |
-| **Muse (1B Token)** | High-Quota AI Accounts | 904 | `¥1 (~$0.1)` | **`¥2.95 (~$0.4)`** | [中文比价](https://aibijia.top/p/muse/) · [English](https://aiprice.top/p/muse/) |
-| **Dreamina / 即梦 AI** | AI Image & Video Credits | 206 | `¥1.1 (~$0.2)` | **`¥6 (~$0.8)`** | [中文比价](https://aibijia.top/p/dreamina/) · [English](https://aiprice.top/p/dreamina/) |
-| **CapCut Pro / 剪映** | Pro Subscriptions & Accounts | 160 | `¥2.5 (~$0.3)` | **`¥2.5 (~$0.3)`** | [中文比价](https://aibijia.top/p/capcut/) · [English](https://aiprice.top/p/capcut/) |
-| **AI API 中转 / 额度** | OpenAI / Claude / Gemini API | 926 | `¥1 (~$0.1)` | **`¥10 (~$1.4)`** | [中文比价](https://aibijia.top/p/ai-api/) · [English](https://aiprice.top/p/ai-api/) |
-| **Gmail / 谷歌老邮箱** | Aged / Verified Google Accounts | 1,333 | `¥1 (~$0.1)` | **`¥26.4 (~$3.6)`** | [中文比价](https://aibijia.top/p/gmail/) · [English](https://aiprice.top/p/gmail/) |
+| **ChatGPT Plus** | Personal Top-up / Account / CDK | 2,826 | `¥6 (~$0.8)` | **`¥6 (~$0.8)`** | [中文比价](https://aibijia.top/p/chatgpt-plus/) · [English](https://aiprice.top/p/chatgpt-plus/) |
+| **ChatGPT Pro** | 100 / 200 / 500 Tiers | 2,410 | `¥180 (~$25)` | **`¥460 (~$63)`** | [中文比价](https://aibijia.top/p/chatgpt-pro/) · [English](https://aiprice.top/p/chatgpt-pro/) |
+| **OpenAI Codex** | Credits / Top-up / Ready Account | 6,343 | `¥1 (~$0.1)` | **`¥17.6 (~$2.4)`** | [中文比价](https://aibijia.top/p/codex/) · [English](https://aiprice.top/p/codex/) |
+| **Claude Pro** | Personal Top-up / Ready Account | 533 | `¥16 (~$2.2)` | **`¥89.54 (~$12)`** | [中文比价](https://aibijia.top/p/claude-pro/) · [English](https://aiprice.top/p/claude-pro/) |
+| **Claude Max** | 5x / 20x High-Quota Plans | 477 | `¥580 (~$80)` | **`¥630 (~$87)`** | [中文比价](https://aibijia.top/p/claude-max/) · [English](https://aiprice.top/p/claude-max/) |
+| **Claude Code** | Max 5x/20x & API Credits | 535 | `¥2.25 (~$0.3)` | **`¥630 (~$87)`** | [中文比价](https://aibijia.top/p/claude-code/) · [English](https://aiprice.top/p/claude-code/) |
+| **Gemini Pro (Google AI Pro)** | Monthly / Annual / Student | 1,232 | `¥8 (~$1.1)` | **`¥18.3 (~$2.5)`** | [中文比价](https://aibijia.top/p/gemini-pro/) · [English](https://aiprice.top/p/gemini-pro/) |
+| **Gemini Ultra** | 5x / 20x Shared & Dedicated | 730 | `¥130 (~$18)` | **`¥197.99 (~$27)`** | [中文比价](https://aibijia.top/p/gemini-ultra/) · [English](https://aiprice.top/p/gemini-ultra/) |
+| **Google Antigravity IDE** | Pro / Ultra Coding Accounts | 956 | `¥1.1 (~$0.2)` | **`¥87 (~$12)`** | [中文比价](https://aibijia.top/p/antigravity/) · [English](https://aiprice.top/p/antigravity/) |
+| **SuperGrok / Grok Plus** | Official Top-up / CDK / Account | 391 | `¥10 (~$1.4)` | **`¥32 (~$4.4)`** | [中文比价](https://aibijia.top/p/grok/) · [English](https://aiprice.top/p/grok/) |
+| **Grok Premium ($30 Tier)** | US Official Top-up / 30d Warranty | 94 | `¥53.1 (~$7.3)` | **`¥125 (~$17)`** | [中文比价](https://aibijia.top/p/grok-premium/) · [English](https://aiprice.top/p/grok-premium/) |
+| **Cursor Pro / Ultra** | AI Coding Subscription | 55 | `¥57.5 (~$7.9)` | **`¥57.5 (~$7.9)`** | [中文比价](https://aibijia.top/p/cursor/) · [English](https://aiprice.top/p/cursor/) |
+| **Muse (1B Token)** | High-Quota AI Accounts | 997 | `¥1 (~$0.1)` | **`¥2.95 (~$0.4)`** | [中文比价](https://aibijia.top/p/muse/) · [English](https://aiprice.top/p/muse/) |
+| **Dreamina / 即梦 AI** | AI Image & Video Credits | 213 | `¥1.1 (~$0.2)` | **`¥6 (~$0.8)`** | [中文比价](https://aibijia.top/p/dreamina/) · [English](https://aiprice.top/p/dreamina/) |
+| **CapCut Pro / 剪映** | Pro Subscriptions & Accounts | 126 | `¥2.5 (~$0.3)` | **`¥2.5 (~$0.3)`** | [中文比价](https://aibijia.top/p/capcut/) · [English](https://aiprice.top/p/capcut/) |
+| **AI API 中转 / 额度** | OpenAI / Claude / Gemini API | 943 | `¥1 (~$0.1)` | **`¥10 (~$1.4)`** | [中文比价](https://aibijia.top/p/ai-api/) · [English](https://aiprice.top/p/ai-api/) |
+| **Gmail / 谷歌老邮箱** | Aged / Verified Google Accounts | 1,531 | `¥1 (~$0.1)` | **`¥26.4 (~$3.6)`** | [中文比价](https://aibijia.top/p/gmail/) · [English](https://aiprice.top/p/gmail/) |
 
 ### 🔍 Side-by-Side Comparison Guides（横向底价对比与避坑指南）
 - **ChatGPT Plus vs Claude Pro vs Gemini Pro vs SuperGrok**: [中文横评](https://aibijia.top/p/chatgpt-vs-claude-vs-gemini/) · [English Benchmark](https://aiprice.top/p/chatgpt-vs-claude-vs-gemini/)
